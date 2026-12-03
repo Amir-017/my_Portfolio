@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/WhatsApp Image 2024-09-28 at 15.59.21_024861f2.jpg";
+import myImg from "../../Assets/3.jpeg";
 import Tilt from "react-parallax-tilt";
 import { AiFillGithub } from "react-icons/ai";
 import { MdOutgoingMail } from "react-icons/md";
